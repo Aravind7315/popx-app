@@ -1,0 +1,265 @@
+/* src/App.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.App {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mobile-container {
+  max-width: 375px;
+  width: 100%;
+  min-height: 100vh;
+  background: #ffffff;
+  padding: 80px 24px 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #2d3748;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.subtitle {
+  font-size: 15px;
+  line-height: 1.5;
+  color: #4a5568;
+  text-align: center;
+  margin-bottom: 40px;
+  max-width: 320px;
+}
+
+.create-account-btn {
+  width: 100%;
+  max-width: 320px;
+  background: #6b46c1;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  cursor: pointer;
+}
+
+.login-btn {
+  width: 100%;
+  max-width: 320px;
+  background: #e9d8fd;
+  color: #6b46c1;
+  border: none;
+  border-radius: 12px;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+
+
+/* Form styles */
+.form-group {
+  width: 100%;
+  max-width: 320px;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #4a5568;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.login-btn-full {
+  width: 100%;
+  max-width: 320px;
+  background: #6b46c1;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.create-btn {
+  width: 100%;
+  max-width: 320px;
+  background: #6b46c1;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.back-link {
+  background: none;
+  border: none;
+  color: #6b46c1;
+  font-size: 14px;
+  margin-top: 16px;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+
+.signup-form {
+  width: 100%;
+  max-width: 320px;
+}
+
+.error {
+  color: #e53e3e;
+  font-size: 13px;
+  margin-top: 4px;
+  display: block;
+}
+
+.radio-group {
+  margin-bottom: 24px;
+  width: 100%;
+  max-width: 320px;
+  text-align: left;
+}
+
+.radio-options {
+  display: flex;
+  gap: 40px;
+  margin-top: 8px;
+}
+
+.radio-options label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.radio-options input[type="radio"] {
+  accent-color: #6b46c1; /* purple radio */
+  width: 18px;
+  height: 18px;
+}
+
+/* Already have these from previous steps, just confirming */
+.login-btn-full {
+  width: 100%;
+  max-width: 320px;
+  background: #6b46c1;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.signup-form {
+  width: 100%;
+  max-width: 320px;
+}
+
+.error {
+  color: #e53e3e;
+  font-size: 13px;
+  margin-top: 4px;
+  display: block;
+}
+/* Settings screen styles */
+.profile-header {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 320px;
+  margin-bottom: 32px;
+  gap: 16px;
+}
+
+.avatar-container {
+  flex-shrink: 0;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #e2e8f0;
+}
+
+.user-info {
+  flex: 1;
+}
+
+.user-name {
+  font-size: 22px;
+  font-weight: 700;
+  color: #2d3748;
+  margin: 0 0 4px 0;
+}
+
+.user-email {
+  font-size: 15px;
+  color: #718096;
+  margin: 0;
+}
+
+.bio-section {
+  width: 100%;
+  max-width: 320px;
+  margin-bottom: 40px;
+}
+
+.bio-text {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #4a5568;
+  text-align: left;
+}
+
+.logout-btn {
+  width: 100%;
+  max-width: 320px;
+  background: #e53e3e; /* red for logout */
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: auto;
+}
